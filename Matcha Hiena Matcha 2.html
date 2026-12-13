@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matcha Hiena Matcha</title>
+<meta name="claude:search" content="Strona startupu Matcha Hiena Matcha: klasyczna matcha w gramaturach 30, 50 i 100 g oraz box do robienia matchy, ze świątecznym rabatem 20%. Wygląd: jasny fiolet i jasny błękit, nowoczesny landing page z zapisem na listę oczekujących i kontaktem e-mail (Instagram wkrótce).">
+<style>
+:root{
+  --bg:#f4f1ff; --surface:#ffffff; --text:#2b2450; --muted:#6a6590;
+  --purple:#b9a4f0; --blue:#a8d4f5; --deep:#5a45b8; --btn:#7c64d6; --sale:#e0568a;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1a1730; --surface:#262244; --text:#f0ecff; --muted:#b4aedb;
+    --purple:#8e78d8; --blue:#6aaedb; --deep:#cbbdff; --btn:#9a85ee; --sale:#ff7fab;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1a1730; --surface:#262244; --text:#f0ecff; --muted:#b4aedb;
+  --purple:#8e78d8; --blue:#6aaedb; --deep:#cbbdff; --btn:#9a85ee; --sale:#ff7fab;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.promo{background:var(--sale);color:#fff;text-align:center;padding:8px 12px;font-weight:700;font-size:.95rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:1.1rem;color:var(--deep);text-decoration:none}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:.95rem}
+.hero{text-align:center;padding:56px 20px 64px;border-radius:32px;background:linear-gradient(135deg,var(--purple),var(--blue))}
+.hero .emoji{font-size:4rem}
+h1{font-size:clamp(2.2rem,8vw,3.8rem);line-height:1.1;margin:12px 0;color:#2b2450}
+.hero p{max-width:520px;margin:0 auto 28px;color:#3a3367;font-size:1.1rem}
+.btn{display:inline-block;background:var(--btn);color:#fff;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:700;border:0;font-size:1rem;cursor:pointer}
+.hero .btn{background:#fff;color:#4a37a0}
+section{padding:48px 0}
+h2{font-size:1.8rem;margin:0 0 12px;color:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--surface);border-radius:20px;padding:24px;box-shadow:0 2px 12px rgba(90,69,184,.12);position:relative}
+.card .ic{font-size:2.2rem}
+.card h3{margin:8px 0 4px}
+.badge{position:absolute;top:14px;right:14px;background:var(--sale);color:#fff;font-size:.8rem;font-weight:800;padding:3px 10px;border-radius:999px}
+.old{text-decoration:line-through;color:var(--muted);margin-right:8px}
+.price{font-weight:800;color:var(--deep);font-size:1.2rem}
+select{margin:8px 0;padding:10px 14px;border-radius:12px;border:2px solid var(--purple);background:var(--surface);color:var(--text);font-size:1rem;width:100%}
+.about p{max-width:640px;color:var(--muted)}
+.signup{background:linear-gradient(135deg,var(--purple),var(--blue));color:#2b2450;border-radius:28px;padding:40px 24px;text-align:center}
+.signup h2{color:#2b2450}
+.signup input{padding:14px 18px;border-radius:999px;border:0;font-size:1rem;width:min(320px,100%);margin:8px 4px;background:#fff;color:#2b2450}
+.signup .btn{background:#4a37a0}
+#msg{margin-top:12px;font-weight:700}
+.contact{text-align:center}
+.contact p{color:var(--muted);margin:6px 0}
+.contact a{color:var(--deep);font-weight:800;font-size:1.2rem;text-decoration:none}
+footer{text-align:center;color:var(--muted);padding:32px 0;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="promo">🎄 Świąteczny rabat -20% na wszystko, tylko teraz!</div>
+<div class="wrap">
+  <header>
+    <a class="logo" href="#top">🍵 Matcha Hiena Matcha</a>
+    <nav><a href="#produkty">Produkty</a><a href="#historia">Historia</a><a href="#zapis">Zapis</a><a href="#kontakt">Kontakt</a></nav>
+  </header>
+
+  <div class="hero" id="top">
+    <div class="emoji">🍵</div>
+    <h1>Matcha z pazurem</h1>
+    <p>Klasyczna, prawdziwa matcha dla tych, którzy mają dość letniej kawy. Teraz ze świątecznym rabatem.</p>
+    <a class="btn" href="#produkty">Zobacz produkty</a>
+  </div>
+
+  <section id="produkty">
+    <h2>Nasze produkty</h2>
+    <p style="color:var(--muted)">Klasyczna matcha w trzech gramaturach i box do zrobienia jej w domu. Ceny to przykładowe wartości.</p>
+    <div class="grid">
+      <div class="card"><span class="badge">-20%</span><div class="ic">🌿</div><h3>Matcha 30 g</h3><p>Na spróbowanie.</p><span class="old">39 zł</span><span class="price">31 zł</span></div>
+      <div class="card"><span class="badge">-20%</span><div class="ic">🌿</div><h3>Matcha 50 g</h3><p>Na kilka tygodni picia.</p><span class="old">59 zł</span><span class="price">47 zł</span></div>
+      <div class="card"><span class="badge">-20%</span><div class="ic">🌿</div><h3>Matcha 100 g</h3><p>Dla prawdziwych fanów.</p><span class="old">99 zł</span><span class="price">79 zł</span></div>
+      <div class="card"><span class="badge">-20%</span><div class="ic">🎁</div><h3>Box do robienia matchy</h3><p>Matcha, bambusowa miotełka, miseczka i łyżeczka.</p>
+        <select id="gram" aria-label="Gramatura matchy w boxie">
+          <option value="0">Z matchą 30 g</option>
+          <option value="1">Z matchą 50 g</option>
+          <option value="2">Z matchą 100 g</option>
+        </select>
+        <span class="old" id="old">99 zł</span><span class="price" id="new">79 zł</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="historia" class="about">
+    <h2>Dlaczego hiena?</h2>
+    <p>Bo hiena się nie przejmuje. Śmieje się głośno, działa w stadzie i zawsze wie, czego chce. Tak samo podchodzimy do matchy: bez zadęcia, za to z charakterem. Jesteśmy małym startupem i dopiero zaczynamy, więc każda filiżanka jest dla nas ważna.</p>
+  </section>
+
+  <section id="zapis">
+    <div class="signup">
+      <h2>Bądź w stadzie</h2>
+      <p>Zapisz się, a damy znać, kiedy ruszy sprzedaż.</p>
+      <input id="email" type="email" placeholder="Twój e-mail" aria-label="E-mail">
+      <button class="btn" id="go" type="button">Zapisz mnie</button>
+      <div id="msg"></div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="contact">
+    <h2>Kontakt</h2>
+    <p>Pytania, współpraca albo zamówienie? Napisz do nas:</p>
+    <a href="mailto:hienamatcha@gmail.com">hienamatcha@gmail.com</a>
+    <p>📸 Instagram już wkrótce!</p>
+  </section>
+
+  <footer>© 2026 Matcha Hiena Matcha. Wszystkie prawa zastrzeżone.</footer>
+</div>
+<script>
+var boxOld=[99,119,159], boxNew=[79,95,127];
+document.getElementById('gram').addEventListener('change',function(e){
+  var i=+e.target.value;
+  document.getElementById('old').textContent=boxOld[i]+' zł';
+  document.getElementById('new').textContent=boxNew[i]+' zł';
+});
+document.getElementById('go').addEventListener('click',function(){
+  var v=document.getElementById('email').value.trim();
+  var m=document.getElementById('msg');
+  m.textContent=/^\S+@\S+\.\S+$/.test(v)?'Dzięki! Jesteś w stadzie 🐾':'Wpisz poprawny adres e-mail.';
+});
+</script>
+</body>
+</html>
